@@ -4,4 +4,4 @@ Projeto de Placa de Circuito Impresso feita para acionamentos de LEDs de um veí
 ## Descrição
 
 
-# Feito por Igor Dela Costa de Oliveira
+Feito por Igor Dela Costa
