@@ -3,6 +3,9 @@ Projeto de Placa de Circuito Impresso feita para acionamentos de LEDs de um veí
 
 ## Descrição
 Projeto completo de placa de circuito impresso (PCB) desenvolvida para o acionamento e verificação de LEDs em um veículo elétrico de Fórmula SAE. O desenvolvimento abrangeu o dimensionamento do circuito, simulações, validação do circuito em bancada, esquemático, roteamento da placa. PCB foi desenvolvida utilizando o software Altium Designer.
+<img width="3509" height="2480" alt="LAMPCHECK_SCH_LAYOUT_page-0006" src="https://github.com/user-attachments/assets/49b90828-5305-495c-9ba0-8884a306f13e" />
+
+<img width="3509" height="2480" alt="LAMPCHECK_SCH_LAYOUT_page-0007" src="https://github.com/user-attachments/assets/f4ee9217-b14d-4fd8-afb2-d5721bdf3760" />
 
 <img width="3509" height="2480" alt="LAMPCHECK_SCH_LAYOUT_page-0008" src="https://github.com/user-attachments/assets/c3cf81f3-418a-420d-88b5-3eee360908cd" />
 
